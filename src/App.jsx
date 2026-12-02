@@ -8,7 +8,7 @@ function App() {
     <>
     <header />
     <section id="center">
-      <h1>Yeet</h1>
+      <h1>Erik Lee</h1>
       
       <input type="text" placeholder="typesomething..." value={message} onChange={(e) => setMessage(e.target.value)} />
    
